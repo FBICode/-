@@ -1,0 +1,16 @@
+{
+    "Locations": [
+        {
+            "UserID": 1,
+            "FavoriteGames": "Moscow"
+        },
+        {
+            "UserID": 2,
+            "FavoriteGames": "Los Angeles"
+        },
+        {
+            "UserID": 3,
+            "FavoriteGames": "Chicago"
+        }
+    ]
+}

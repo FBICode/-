@@ -1,0 +1,16 @@
+{
+    "Games": [
+        {
+            "UserID": 1,
+            "FavoriteGames": "Warcraft"
+        },
+        {
+            "UserID": 2,
+            "FavoriteGames": "Gta 5"
+        },
+        {
+            "UserID": 3,
+            "FavoriteGames": "Minecraft"
+        }
+    ]
+}

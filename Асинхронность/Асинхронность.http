@@ -1,0 +1,6 @@
+@Асинхронность_HostAddress = http://localhost:5144
+
+GET {{Асинхронность_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
